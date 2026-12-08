@@ -79,6 +79,9 @@ export default function MarketingFooter() {
         <div className="border-t border-gray-100 pt-6 flex flex-col sm:flex-row items-center justify-between gap-2">
           <p className="text-xs text-gray-400">© {year} PostCraft AI. All rights reserved.</p>
           <p className="text-xs text-gray-400">Powered by Google Gemini · Pollinations.ai</p>
+          <a href="https://www.khomeriki.design/" rel="author" className="text-xs text-gray-500 hover:text-violet-600 transition-colors">
+            Designed &amp; built by Nodari Khomeriki
+          </a>
         </div>
       </div>
     </footer>
